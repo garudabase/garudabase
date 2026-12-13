@@ -29,9 +29,11 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 │   ├── adr/                        # Architecture Decision Records
 │   └── stacks/
 │       ├── php-symfony.md          # First backend target: PHP + Symfony blueprint
+│       ├── go-chi.md               # Second backend target: Go + Chi blueprint
 │       └── ts-astro-vue.md         # First frontend target: Astro SSR + Vue 3 blueprint
 ├── backend/                        # Optional Git Submodules for backend stack repos
-│   └── php-symfony/                # -> github.com/garudabase/backend-php-symfony
+│   ├── php-symfony/                # -> github.com/garudabase/backend-php-symfony
+│   └── go-chi/                     # -> github.com/garudabase/backend-go-chi
 └── frontend/                       # Optional Git Submodules for frontend stack repos
     └── ts-astro-vue/               # -> github.com/garudabase/frontend-ts-astro-vue
 ```
@@ -44,7 +46,7 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 | :--- | :--- | :--- | :--- |
 | **Umbrella** | `garudabase/garudabase` | Docs, Specs, AI Guardrails & Submodules | Active |
 | **Backend #1** | `garudabase/backend-php-symfony` | **PHP 8.4 + Symfony 8.2** | Active |
-| **Backend #2** | `garudabase/backend-go-chi` | Go (Chi / Echo) | Planned |
+| **Backend #2** | `garudabase/backend-go-chi` | **Go 1.24 + Chi v5** | Active |
 | **Backend #3** | `garudabase/backend-ts-nestjs` | TypeScript (NestJS + Fastify) | Planned |
 | **Frontend #1** | `garudabase/frontend-ts-astro-vue` | **Astro SSR + Vue 3 + TypeScript (BFF)** | Active |
 
@@ -58,4 +60,5 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 - **Core Modules Specification**: [docs/MODULES_SPEC.md](./docs/MODULES_SPEC.md)
 - **Framework Recommendations**: [docs/STACK_RECOMMENDATIONS.md](./docs/STACK_RECOMMENDATIONS.md)
 - **PHP Symfony Blueprint**: [docs/stacks/php-symfony.md](./docs/stacks/php-symfony.md)
+- **Go + Chi Blueprint**: [docs/stacks/go-chi.md](./docs/stacks/go-chi.md)
 - **Astro + Vue Blueprint**: [docs/stacks/ts-astro-vue.md](./docs/stacks/ts-astro-vue.md)

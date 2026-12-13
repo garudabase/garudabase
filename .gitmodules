@@ -4,3 +4,6 @@
 [submodule "frontend/ts-astro-vue"]
 	path = frontend/ts-astro-vue
 	url = https://github.com/garudabase/frontend-ts-astro-vue.git
+[submodule "backend/go-chi"]
+	path = backend/go-chi
+	url = https://github.com/garudabase/backend-go-chi.git
