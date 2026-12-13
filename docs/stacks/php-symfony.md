@@ -31,6 +31,8 @@ This is the **first reference implementation** of GarudaBase (`garudabase/backen
 - `php bin/console app:seed-rbac` — Seeds default roles (`ROLE_SUPER_ADMIN`, `ROLE_ADMIN`, `ROLE_USER`) and permissions.
 - `php bin/console app:create-admin <email> [--promote]` — Creates a new Super Admin or promotes an existing user.
 - `php bin/console app:purge-sessions --days=30` — Purges expired/revoked sessions older than retention period.
+- `./scripts/smoke-test.sh` — Runs 33 live `curl` checks across health, OpenAPI, i18n errors, auth, avatar upload, RBAC, MFA setup, and refresh reuse revocation.
+- `docs/DEPLOYMENT_CPANEL.md` + `public/.htaccess` — Shared hosting / cPanel / Hostinger Apache guide with `Authorization` header passthrough.
 
 ---
 

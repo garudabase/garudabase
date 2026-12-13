@@ -28,10 +28,12 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 │   ├── STACK_RECOMMENDATIONS.md    # Recommended enterprise frameworks (Backend & Frontend)
 │   ├── adr/                        # Architecture Decision Records
 │   └── stacks/
-│       └── php-symfony.md          # First target: PHP + Symfony implementation blueprint
+│       ├── php-symfony.md          # First backend target: PHP + Symfony blueprint
+│       └── ts-astro-vue.md         # First frontend target: Astro SSR + Vue 3 blueprint
 ├── backend/                        # Optional Git Submodules for backend stack repos
 │   └── php-symfony/                # -> github.com/garudabase/backend-php-symfony
 └── frontend/                       # Optional Git Submodules for frontend stack repos
+    └── ts-astro-vue/               # -> github.com/garudabase/frontend-ts-astro-vue
 ```
 
 ---
@@ -56,3 +58,4 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 - **Core Modules Specification**: [docs/MODULES_SPEC.md](./docs/MODULES_SPEC.md)
 - **Framework Recommendations**: [docs/STACK_RECOMMENDATIONS.md](./docs/STACK_RECOMMENDATIONS.md)
 - **PHP Symfony Blueprint**: [docs/stacks/php-symfony.md](./docs/stacks/php-symfony.md)
+- **Astro + Vue Blueprint**: [docs/stacks/ts-astro-vue.md](./docs/stacks/ts-astro-vue.md)
