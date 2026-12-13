@@ -1,28 +1,34 @@
 # Stack Blueprint: PHP + Symfony (`backend/php-symfony`)
 
-This is the **first reference implementation** of GarudaBase. It targets **PHP 8.3+ / 8.4+** and **Symfony 7.x LTS** (API-first, stateless/hybrid Redis-backed security).
+This is the **first reference implementation** of GarudaBase (`garudabase/backend-php-symfony`). It targets **PHP 8.4+** and **Symfony 8.2** (API-first, stateless JWT + Redis-backed session revocation).
 
 ---
 
 ## 1. Core Dependencies & Tooling
 
-- **Runtime**: PHP 8.3+ / 8.4+, Symfony 7.x (`symfony/skeleton` + `webapp` security/orm packs)
-- **Database & Cache**:
+- **Runtime**: PHP 8.4+, Symfony 8.2 (`symfony/skeleton`), FrankenPHP production target (`compose.prod.yaml`)
+- **Database, Cache & Mail**:
   - `doctrine/orm` + `doctrine/doctrine-migrations-bundle` (PostgreSQL 16+)
-  - `predis/predis` or `ext-redis` (Redis 7+ for Sessions, RateLimiter, Permission Cache)
-- **Security & Auth**:
-  - `symfony/security-bundle` (Password Hasher `argon2id`, Firewalls, Voters, Access Control)
-  - `lexik/jwt-authentication-bundle` (Asymmetric `RS256` / `EdDSA` JWTs)
-  - `spomky-labs/otphp` (TOTP MFA support)
-  - `symfony/rate-limiter` + `symfony/lock` (Brute-force & endpoint throttling)
-- **Logging & Observability**:
-  - `symfony/monolog-bundle` (JSON formatter, dedicated `security` & `audit` channels, custom PII redaction processor)
-  - `symfony/uid` (UUIDv7 for IDs and `trace_id`)
+  - `predis/predis` (Redis 7+ for Sessions, RateLimiter)
+  - `symfony/mailer` + Mailpit (dev SMTP on `1025`, Web UI on `8025`)
+- **Security, Auth & i18n**:
+  - `symfony/security-bundle` (Argon2id, Voters, Firewalls)
+  - `lexik/jwt-authentication-bundle` (Asymmetric `RS256` JWTs)
+  - `spomky-labs/otphp` + `ext-sodium` (`SecretBox` XChaCha20-Poly1305 encrypted MFA secrets)
+  - `symfony/rate-limiter`, `nelmio/cors-bundle`, `symfony/translation` (`en` / `id`)
+- **Observability & API Docs**:
+  - `symfony/monolog-bundle` (JSON `app`, `security`, `audit` channels + PII redaction)
+  - `sentry/sentry-symfony` (optional via `SENTRY_DSN`, with `SentryBeforeSendCallback` PII scrubber)
+  - `nelmio/api-doc-bundle` (`/api/doc`, `/api/doc.json` in `dev`/`test`) + `/llms.txt`
 - **Quality & Security Gates**:
-  - `phpstan/phpstan` (Level `max`) + `phpstan/phpstan-symfony` + `phpstan/phpstan-doctrine`
-  - `friendsofphp/php-cs-fixer` (PSR-12 / Symfony coding standard)
-  - `phpunit/phpunit` (Unit + Functional Security Tests)
-  - `roave/security-advisories` (Blocks known vulnerable Composer packages)
+  - `phpstan/phpstan` (Level `max`), `friendsofphp/php-cs-fixer`, `phpunit/phpunit`, GitHub Actions CI + Trivy CVE scan
+
+---
+
+## 2. Operational Commands
+
+- `php bin/console app:seed-rbac` — Seeds default roles (`ROLE_SUPER_ADMIN`, `ROLE_ADMIN`, `ROLE_USER`) and permissions.
+- `php bin/console app:purge-sessions --days=30` — Purges expired/revoked sessions older than retention period.
 
 ---
 

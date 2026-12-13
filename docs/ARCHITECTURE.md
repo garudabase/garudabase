@@ -66,6 +66,10 @@ All backend templates expose consistent endpoints and response structures so any
 | **Auth** | `POST /api/v1/auth/logout` | Revoke current session & refresh token |
 | **Auth** | `POST /api/v1/auth/refresh` | Rotate refresh token & issue new access token |
 | **Auth** | `GET /api/v1/auth/me` | Return authenticated user profile, roles, and effective permissions |
+| **Auth** | `POST /api/v1/auth/me` (`DELETE`) | Anonymize and deactivate user account (ISO 27701 / UU PDP) |
+| **Auth** | `POST /api/v1/auth/verify-email` | Verify email using hashed token |
+| **Auth** | `POST /api/v1/auth/password-reset/request` | Request password reset email (`202 Accepted`) |
+| **Auth** | `POST /api/v1/auth/password-reset/confirm` | Reset password & revoke all active sessions |
 | **Auth** | `POST /api/v1/auth/mfa/verify` | Verify TOTP/MFA challenge |
 | **Session** | `GET /api/v1/sessions` | List active sessions for current user |
 | **Session** | `DELETE /api/v1/sessions/{id}` | Revoke a specific session |
