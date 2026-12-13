@@ -1,0 +1,3 @@
+[submodule "backend/php-symfony"]
+	path = backend/php-symfony
+	url = https://github.com/garudabase/backend-php-symfony.git
