@@ -20,6 +20,7 @@ This is the **first reference implementation** of GarudaBase (`garudabase/backen
   - `symfony/monolog-bundle` (JSON `app`, `security`, `audit` channels + PII redaction)
   - `sentry/sentry-symfony` (optional via `SENTRY_DSN`, with `SentryBeforeSendCallback` PII scrubber)
   - `nelmio/api-doc-bundle` (`/api/doc`, `/api/doc.json` in `dev`/`test`) + `/llms.txt`
+  - `league/flysystem-bundle` + `league/flysystem-aws-s3-v3` (`STORAGE_DRIVER=local|s3` via `StorageService`)
 - **Quality & Security Gates**:
   - `phpstan/phpstan` (Level `max`), `friendsofphp/php-cs-fixer`, `phpunit/phpunit`, GitHub Actions CI + Trivy CVE scan
 
@@ -28,6 +29,7 @@ This is the **first reference implementation** of GarudaBase (`garudabase/backen
 ## 2. Operational Commands
 
 - `php bin/console app:seed-rbac` — Seeds default roles (`ROLE_SUPER_ADMIN`, `ROLE_ADMIN`, `ROLE_USER`) and permissions.
+- `php bin/console app:create-admin <email> [--promote]` — Creates a new Super Admin or promotes an existing user.
 - `php bin/console app:purge-sessions --days=30` — Purges expired/revoked sessions older than retention period.
 
 ---

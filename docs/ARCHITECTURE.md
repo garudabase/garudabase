@@ -66,7 +66,14 @@ All backend templates expose consistent endpoints and response structures so any
 | **Auth** | `POST /api/v1/auth/logout` | Revoke current session & refresh token |
 | **Auth** | `POST /api/v1/auth/refresh` | Rotate refresh token & issue new access token |
 | **Auth** | `GET /api/v1/auth/me` | Return authenticated user profile, roles, and effective permissions |
-| **Auth** | `POST /api/v1/auth/me` (`DELETE`) | Anonymize and deactivate user account (ISO 27701 / UU PDP) |
+| **Auth** | `PATCH /api/v1/auth/me` | Update user profile (`fullName`) |
+| **Auth** | `POST /api/v1/auth/me/avatar` | Upload profile avatar (JPEG/PNG/WebP, max 2MB, Local or S3) |
+| **Auth** | `GET /api/v1/auth/me/avatar` | Stream authenticated user avatar |
+| **Auth** | `POST /api/v1/auth/change-password` | Change password (verifies current password) |
+| **Auth** | `DELETE /api/v1/auth/me` | Anonymize and deactivate user account (ISO 27701 / UU PDP) |
+| **Admin** | `GET /api/v1/admin/users` | List users (requires `users:read`) |
+| **Admin** | `POST /api/v1/admin/users/{id}/reset-mfa` | Disable MFA & revoke sessions (requires `users:write`) |
+| **Admin** | `POST /api/v1/admin/users/{id}/force-password-reset` | Randomize password & email reset token (requires `users:write`) |
 | **Auth** | `POST /api/v1/auth/verify-email` | Verify email using hashed token |
 | **Auth** | `POST /api/v1/auth/password-reset/request` | Request password reset email (`202 Accepted`) |
 | **Auth** | `POST /api/v1/auth/password-reset/confirm` | Reset password & revoke all active sessions |
