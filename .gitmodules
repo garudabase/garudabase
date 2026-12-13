@@ -1,3 +1,6 @@
 [submodule "backend/php-symfony"]
 	path = backend/php-symfony
 	url = https://github.com/garudabase/backend-php-symfony.git
+[submodule "frontend/ts-astro-vue"]
+	path = frontend/ts-astro-vue
+	url = https://github.com/garudabase/frontend-ts-astro-vue.git

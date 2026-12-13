@@ -44,7 +44,7 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 | **Backend #1** | `garudabase/backend-php-symfony` | **PHP 8.4 + Symfony 8.2** | Active |
 | **Backend #2** | `garudabase/backend-go-chi` | Go (Chi / Echo) | Planned |
 | **Backend #3** | `garudabase/backend-ts-nestjs` | TypeScript (NestJS + Fastify) | Planned |
-| **Frontend #1** | `garudabase/frontend-ts-nextjs` | TypeScript (Next.js App Router BFF) | Planned |
+| **Frontend #1** | `garudabase/frontend-ts-astro-vue` | **Astro SSR + Vue 3 + TypeScript (BFF)** | Active |
 
 ---
 
