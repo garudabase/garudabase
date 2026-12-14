@@ -13,3 +13,6 @@
 [submodule "examples/helpdesk"]
 	path = examples/helpdesk
 	url = https://github.com/garudabase/sample-helpdesk.git
+[submodule "examples/approval"]
+	path = examples/approval
+	url = https://github.com/garudabase/sample-approval.git

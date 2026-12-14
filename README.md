@@ -44,7 +44,8 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 └── packages/                       # Shared ecosystem packages
     └── garuda-ui/                  # -> github.com/garudabase/garuda-ui
 └── examples/                       # Reference sample applications
-    └── helpdesk/                   # -> github.com/garudabase/sample-helpdesk
+    ├── helpdesk/                   # -> github.com/garudabase/sample-helpdesk
+    └── approval/                   # -> github.com/garudabase/sample-approval
 ```
 
 ---
@@ -60,6 +61,7 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 | **Frontend #1** | `garudabase/frontend-ts-astro-vue` | **Astro SSR + Vue 3 + TypeScript (BFF)** | Active |
 | **Design System** | `garudabase/garuda-ui` | **Garuda UI (`@garudabase/ui`: Tokens + Vue 3 / Reka UI)** | Active |
 | **Sample #1** | `garudabase/sample-helpdesk` | **B2B Internal SaaS Helpdesk (Symfony 8.2 + Astro/Vue)** | Active |
+| **Sample #2** | `garudabase/sample-approval` | **3-Stage Approval Workflow / Maker–Checker (Symfony 8.2 + Astro/Vue)** | Active |
 
 ---
 
