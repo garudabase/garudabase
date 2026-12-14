@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="./docs/assets/logo.svg" alt="GarudaBase" width="56" />
+</p>
+
 # GarudaBase
 
 **GarudaBase** ([github.com/garudabase](https://github.com/garudabase)) is an enterprise-grade, security-first polyglot template ecosystem for **Backend** and **Frontend** applications.
