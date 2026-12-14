@@ -10,3 +10,6 @@
 [submodule "packages/garuda-ui"]
 	path = packages/garuda-ui
 	url = https://github.com/garudabase/garuda-ui.git
+[submodule "examples/helpdesk"]
+	path = examples/helpdesk
+	url = https://github.com/garudabase/sample-helpdesk.git
