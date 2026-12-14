@@ -36,6 +36,8 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 │   └── go-chi/                     # -> github.com/garudabase/backend-go-chi
 └── frontend/                       # Optional Git Submodules for frontend stack repos
     └── ts-astro-vue/               # -> github.com/garudabase/frontend-ts-astro-vue
+└── packages/                       # Shared ecosystem packages
+    └── garuda-ui/                  # -> github.com/garudabase/garuda-ui
 ```
 
 ---
@@ -49,6 +51,7 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 | **Backend #2** | `garudabase/backend-go-chi` | **Go 1.24 + Chi v5** | Active |
 | **Backend #3** | `garudabase/backend-ts-nestjs` | TypeScript (NestJS + Fastify) | Planned |
 | **Frontend #1** | `garudabase/frontend-ts-astro-vue` | **Astro SSR + Vue 3 + TypeScript (BFF)** | Active |
+| **Design System** | `garudabase/garuda-ui` | **Garuda UI (`@garudabase/ui`: Tokens + Vue 3 / Reka UI)** | Active |
 
 ---
 

@@ -7,3 +7,6 @@
 [submodule "backend/go-chi"]
 	path = backend/go-chi
 	url = https://github.com/garudabase/backend-go-chi.git
+[submodule "packages/garuda-ui"]
+	path = packages/garuda-ui
+	url = https://github.com/garudabase/garuda-ui.git
