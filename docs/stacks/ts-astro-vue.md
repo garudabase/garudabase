@@ -10,6 +10,7 @@ This is the **first reference frontend implementation** of GarudaBase (`garudaba
 - **Styling & UI Components**:
   - Tailwind CSS v4 (`@tailwindcss/vite`)
   - `reka-ui` + `@lucide/vue` + `class-variance-authority` + `clsx` + `tailwind-merge` (`src/components/ui/*`)
+  - GarudaBase **Merah-Gold-Putih** brand palette (`src/styles/global.css`), Logo 7 SVG, and multi-size `favicon.ico` / `favicon.svg`
   - Dark & Light theme switching persisted in `localStorage`
 - **Security & BFF Pattern**:
   - `HttpOnly`, `SameSite=Lax` cookies (`gb_access_token`, `gb_refresh_token`) managed exclusively by Astro server endpoints (`src/lib/bff.ts`)

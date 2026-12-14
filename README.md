@@ -34,7 +34,8 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 │   └── stacks/
 │       ├── php-symfony.md          # First backend target: PHP + Symfony blueprint
 │       ├── go-chi.md               # Second backend target: Go + Chi blueprint
-│       └── ts-astro-vue.md         # First frontend target: Astro SSR + Vue 3 blueprint
+│       ├── ts-astro-vue.md         # First frontend target: Astro SSR + Vue 3 blueprint
+│       └── garuda-ui.md            # Design system & Vue 3 UI kit blueprint
 ├── backend/                        # Optional Git Submodules for backend stack repos
 │   ├── php-symfony/                # -> github.com/garudabase/backend-php-symfony
 │   └── go-chi/                     # -> github.com/garudabase/backend-go-chi
@@ -69,3 +70,4 @@ garudabase/                         # Umbrella repo (github.com/garudabase/garud
 - **PHP Symfony Blueprint**: [docs/stacks/php-symfony.md](./docs/stacks/php-symfony.md)
 - **Go + Chi Blueprint**: [docs/stacks/go-chi.md](./docs/stacks/go-chi.md)
 - **Astro + Vue Blueprint**: [docs/stacks/ts-astro-vue.md](./docs/stacks/ts-astro-vue.md)
+- **Garuda UI Blueprint**: [docs/stacks/garuda-ui.md](./docs/stacks/garuda-ui.md)
